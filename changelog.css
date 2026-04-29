@@ -1,0 +1,222 @@
+body {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#container {
+  height: 625px;
+  width: 500px;
+  background-color: white;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+#innner-container {
+  border: 2px solid black;
+  border-radius: 15px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+#half {
+  width: 100%;
+  height: 85%;
+  /* background-color: blue; */
+  display: flex;
+  flex-direction: column;
+}
+button {
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 250px;
+}
+
+#btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+}
+
+#top {
+  width: 100%;
+  height: 15%;
+  /* background-color: red; */
+  border-radius: 15px 15px 0 0;
+}
+
+#top-text {
+  padding-top: 1px;
+  text-align: center;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+#top-text h2 {
+  font-size: 35px;
+  margin-top: 10px;
+}
+#top-text h5 {
+  font-size: 10px;
+  margin-top: 10px;
+}
+
+#boxs {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+#first-box {
+  width: 39.5%;
+  height: 100%;
+  /* background-color: rgb(23, 152, 25); */
+  display: flex;
+  flex-direction: column;
+}
+#second-box {
+  width: 0.5%;
+  height: 100;
+  background-color: black;
+}
+#third-box {
+  width: 60%;
+  height: 100%;
+  /* background-color: rgba(12, 173, 209, 0.707); */
+  display: flex;
+  flex-direction: column;
+}
+
+#box1 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(237, 249, 74); */
+}
+#box2 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(190, 21, 21); */
+}
+#box3 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(6, 28, 26); */
+}
+#box4 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(233, 12, 148); */
+}
+#box5 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(39, 10, 111); */
+}
+#box6 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(170, 30, 209); */
+}
+#box7 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(227, 80, 114); */
+}
+#box8 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(237, 249, 74); */
+}
+#box9 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(190, 21, 21); */
+}
+#box10 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(6, 28, 26); */
+}
+#box11 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(233, 12, 148); */
+}
+#box12 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(39, 10, 111); */
+}
+#box13 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(170, 30, 209); */
+}
+#box14 {
+  width: 100%;
+  height: 14.3%;
+  /* background-color: rgb(227, 80, 114); */
+}
+.test {
+  background-color: black;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  margin-top: 27px;
+  margin-left: -7px;
+  position: relative;
+}
+#dot1 {
+  height: 10px;
+  width: 15px;
+  border-radius: 50%;
+  background-color: black;
+}
+#dot2,
+#dot3,
+#dot4,
+#dot5,
+#dot6,
+#dot7 {
+  margin-top: 55px;
+}
+
+#box1 p {
+  font-size: 14px;
+  margin-left: 30px;
+  margin-top: 30px;
+}
+#box2 p {
+  font-size: 14px;
+  margin-left: 30px;
+  margin-top: 35px;
+}
+#box3 p,
+#box4 p,
+#box5 p,
+#box6 p,
+#box7 p,
+#box8 p,
+#box9 p,
+#box10 p,
+#box11 p,
+#box12 p,
+#box13 p,
+#box14 p {
+  font-size: 14px;
+  margin-left: 30px;
+  margin-top: 30px;
+}
